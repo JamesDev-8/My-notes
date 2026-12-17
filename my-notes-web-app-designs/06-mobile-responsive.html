@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>My Notes</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "inverse-surface": "#2f3132",
+            "error-container": "#ffdad6",
+            "secondary-fixed-dim": "#bfc6da",
+            "on-tertiary-fixed": "#410005",
+            "background": "#f9f9fb",
+            "surface-container": "#edeef0",
+            "on-secondary-container": "#5c6475",
+            "tertiary": "#910f1b",
+            "surface-variant": "#e2e2e4",
+            "primary-fixed": "#dbe1ff",
+            "surface-container-low": "#f3f3f5",
+            "on-error": "#ffffff",
+            "surface-dim": "#d9dadc",
+            "on-surface": "#1a1c1d",
+            "inverse-on-surface": "#f0f0f2",
+            "on-tertiary": "#ffffff",
+            "secondary-container": "#dbe2f7",
+            "tertiary-fixed-dim": "#ffb3ae",
+            "surface-container-lowest": "#ffffff",
+            "on-primary-fixed-variant": "#003fa5",
+            "surface-container-high": "#e8e8ea",
+            "on-surface-variant": "#434653",
+            "on-secondary-fixed-variant": "#3f4757",
+            "on-primary-fixed": "#00184a",
+            "tertiary-fixed": "#ffdad7",
+            "inverse-primary": "#b3c5ff",
+            "on-primary": "#ffffff",
+            "on-secondary-fixed": "#141c2a",
+            "surface-bright": "#f9f9fb",
+            "primary-container": "#2b59c3",
+            "secondary": "#575e6f",
+            "on-background": "#1a1c1d",
+            "on-tertiary-fixed-variant": "#8f0d19",
+            "on-error-container": "#93000a",
+            "on-tertiary-container": "#ffcfcc",
+            "tertiary-container": "#b32c2f",
+            "error": "#ba1a1a",
+            "on-primary-container": "#d0daff",
+            "primary-fixed-dim": "#b3c5ff",
+            "surface-tint": "#2958c2",
+            "outline": "#747684",
+            "surface-container-highest": "#e2e2e4",
+            "outline-variant": "#c3c6d5",
+            "surface": "#f9f9fb",
+            "secondary-fixed": "#dbe2f7",
+            "primary": "#0040a8",
+            "on-secondary": "#ffffff"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "margin": "1.5rem",
+            "space-md": "1rem",
+            "gutter": "1rem",
+            "space-xs": "0.25rem",
+            "space-sm": "0.5rem",
+            "space-lg": "1.5rem",
+            "space-xl": "2rem"
+          },
+          "fontFamily": {
+            "body-sm": [
+              "Manrope"
+            ],
+            "body-md": [
+              "Manrope"
+            ],
+            "label-md": [
+              "Manrope"
+            ],
+            "headline-lg": [
+              "Plus Jakarta Sans"
+            ],
+            "body-lg": [
+              "Manrope"
+            ],
+            "label-lg": [
+              "Manrope"
+            ],
+            "headline-sm": [
+              "Plus Jakarta Sans"
+            ],
+            "headline-lg-mobile": [
+              "Plus Jakarta Sans"
+            ],
+            "headline-md": [
+              "Plus Jakarta Sans"
+            ],
+            "label-sm": [
+              "Manrope"
+            ]
+          },
+          "fontSize": {
+            "body-sm": [
+              "13px",
+              {
+                "lineHeight": "20px",
+                "fontWeight": "400"
+              }
+            ],
+            "body-md": [
+              "14px",
+              {
+                "lineHeight": "22px",
+                "fontWeight": "400"
+              }
+            ],
+            "label-md": [
+              "12px",
+              {
+                "lineHeight": "16px",
+                "letterSpacing": "0.02em",
+                "fontWeight": "600"
+              }
+            ],
+            "headline-lg": [
+              "36px",
+              {
+                "lineHeight": "44px",
+                "letterSpacing": "-0.02em",
+                "fontWeight": "700"
+              }
+            ],
+            "body-lg": [
+              "16px",
+              {
+                "lineHeight": "26px",
+                "fontWeight": "400"
+              }
+            ],
+            "label-lg": [
+              "14px",
+              {
+                "lineHeight": "20px",
+                "fontWeight": "600"
+              }
+            ],
+            "headline-sm": [
+              "18px",
+              {
+                "lineHeight": "26px",
+                "letterSpacing": "-0.005em",
+                "fontWeight": "600"
+              }
+            ],
+            "headline-lg-mobile": [
+              "28px",
+              {
+                "lineHeight": "36px",
+                "letterSpacing": "-0.015em",
+                "fontWeight": "700"
+              }
+            ],
+            "headline-md": [
+              "24px",
+              {
+                "lineHeight": "32px",
+                "letterSpacing": "-0.01em",
+                "fontWeight": "600"
+              }
+            ],
+            "label-sm": [
+              "11px",
+              {
+                "lineHeight": "14px",
+                "letterSpacing": "0.03em",
+                "fontWeight": "500"
+              }
+            ]
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface font-body-md text-body-md antialiased min-h-screen overflow-x-hidden">
+<header class="sticky top-0 z-30 w-full bg-surface-container-lowest dark:bg-inverse-surface shadow-sm dark:shadow-none">
+<div class="flex justify-between items-center w-full max-w-6xl mx-auto px-4 py-3.5">
+<div class="flex items-center gap-2 shrink-0">
+<span aria-hidden="true" class="material-symbols-outlined text-primary text-[22px]">menu_book</span>
+<h1 class="text-headline-md font-headline-md font-bold tracking-tight text-on-surface dark:text-inverse-on-surface whitespace-nowrap">My Notes</h1>
+</div>
+<div class="relative shrink-0">
+<label class="sr-only" for="sort-select">Sort notes</label>
+<select class="appearance-none bg-surface-container-low text-on-surface font-label-md text-label-md border border-outline-variant/60 rounded-lg pl-3 pr-8 py-2 focus:outline-none focus:ring-2 focus:ring-primary-container/20 focus:border-primary-container transition-colors duration-200 cursor-pointer" id="sort-select">
+<option value="newest">Sort: Newest</option>
+<option value="oldest">Sort: Oldest</option>
+<option value="title">Sort: Aâ€“Z</option>
+</select>
+<span aria-hidden="true" class="material-symbols-outlined pointer-events-none absolute right-2 top-1/2 -translate-y-1/2 text-on-surface-variant text-[18px]">expand_more</span>
+</div>
+</div>
+</header>
+<main class="w-full max-w-md mx-auto px-4 py-4 space-y-4">
+<section aria-label="Create a new note" class="bg-surface-container-lowest border border-outline-variant/60 rounded-xl p-4 shadow-sm">
+<form class="space-y-3.5" id="create-note-form">
+<div>
+<label class="block font-label-lg text-label-lg text-on-surface mb-1.5" for="note-title">Title</label>
+<input class="w-full bg-surface-container-lowest border border-outline-variant/70 rounded-lg px-3 py-2.5 font-body-md text-body-md text-on-surface placeholder:text-on-surface-variant/60 focus:outline-none focus:ring-2 focus:ring-primary-container/20 focus:border-primary-container transition-colors duration-200" id="note-title" placeholder="Give your note a title..." required="" type="text"/>
+</div>
+<div>
+<label class="block font-label-lg text-label-lg text-on-surface mb-1.5" for="note-body">Note</label>
+<textarea class="w-full bg-surface-container-lowest border border-outline-variant/70 rounded-lg px-3 py-2.5 font-body-md text-body-md text-on-surface placeholder:text-on-surface-variant/60 focus:outline-none focus:ring-2 focus:ring-primary-container/20 focus:border-primary-container transition-colors duration-200 resize-none" id="note-body" placeholder="Write your note here..." required="" rows="4"></textarea>
+</div>
+<button class="w-full h-11 bg-primary-container text-on-primary font-label-lg text-label-lg rounded-lg hover:bg-primary active:scale-[0.99] transition-all duration-200 flex items-center justify-center" type="submit">
+          Add note
+        </button>
+</form>
+</section>
+<section aria-label="Notes list" class="space-y-3.5 pb-6" id="notes-list">
+<article class="note-card bg-surface-container-lowest border border-outline-variant/60 rounded-xl p-4 shadow-sm transition-shadow duration-200">
+<h2 class="font-headline-sm text-headline-sm text-on-surface mb-1.5">Shopping list</h2>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-3 mb-3">
+          Milk, eggs, sourdough bread, coffee beans, and fresh spinach for the week...
+        </p>
+<div class="border-t border-outline-variant/40 pt-3 flex items-center justify-between gap-3">
+<time class="font-label-sm text-label-sm text-on-surface-variant whitespace-nowrap">Dec 8, 2026</time>
+<div class="flex items-center gap-2.5">
+<button class="edit-btn min-h-[36px] px-3.5 py-1.5 rounded-lg border border-outline-variant/70 bg-surface-container-lowest text-on-surface font-label-md text-label-md hover:bg-surface-container transition-colors duration-200" type="button">
+              Edit
+            </button>
+<button class="delete-btn min-h-[36px] px-3.5 py-1.5 rounded-lg border border-error/40 bg-surface-container-lowest text-error font-label-md text-label-md hover:bg-error-container/40 transition-colors duration-200" type="button">
+              Delete
+            </button>
+</div>
+</div>
+</article>
+<article class="note-card bg-surface-container-lowest border border-outline-variant/60 rounded-xl p-4 shadow-sm transition-shadow duration-200">
+<h2 class="font-headline-sm text-headline-sm text-on-surface mb-1.5">JS Array Methods</h2>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-3 mb-3">
+          Remember: map() transforms items, filter() keeps matching items, reduce() combines...
+        </p>
+<div class="border-t border-outline-variant/40 pt-3 flex items-center justify-between gap-3">
+<time class="font-label-sm text-label-sm text-on-surface-variant whitespace-nowrap">Dec 8, 2026</time>
+<div class="flex items-center gap-2.5">
+<button class="edit-btn min-h-[36px] px-3.5 py-1.5 rounded-lg border border-outline-variant/70 bg-surface-container-lowest text-on-surface font-label-md text-label-md hover:bg-surface-container transition-colors duration-200" type="button">
+              Edit
+            </button>
+<button class="delete-btn min-h-[36px] px-3.5 py-1.5 rounded-lg border border-error/40 bg-surface-container-lowest text-error font-label-md text-label-md hover:bg-error-container/40 transition-colors duration-200" type="button">
+              Delete
+            </button>
+</div>
+</div>
+</article>
+<article class="note-card bg-surface-container-lowest border border-outline-variant/60 rounded-xl p-4 shadow-sm transition-shadow duration-200">
+<h2 class="font-headline-sm text-headline-sm text-on-surface mb-1.5">Weekend Reading</h2>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-3 mb-3">
+          Finish chapter 4 on DOM event delegation and try building a small keyboard shortcut...
+        </p>
+<div class="border-t border-outline-variant/40 pt-3 flex items-center justify-between gap-3">
+<time class="font-label-sm text-label-sm text-on-surface-variant whitespace-nowrap">Dec 7, 2026</time>
+<div class="flex items-center gap-2.5">
+<button class="edit-btn min-h-[36px] px-3.5 py-1.5 rounded-lg border border-outline-variant/70 bg-surface-container-lowest text-on-surface font-label-md text-label-md hover:bg-surface-container transition-colors duration-200" type="button">
+              Edit
+            </button>
+<button class="delete-btn min-h-[36px] px-3.5 py-1.5 rounded-lg border border-error/40 bg-surface-container-lowest text-error font-label-md text-label-md hover:bg-error-container/40 transition-colors duration-200" type="button">
+              Delete
+            </button>
+</div>
+</div>
+</article>
+</section>
+</main>
+<script>
+    const form = document.getElementById('create-note-form');
+    const titleInput = document.getElementById('note-title');
+    const bodyInput = document.getElementById('note-body');
+    const notesList = document.getElementById('notes-list');
+    const sortSelect = document.getElementById('sort-select');
+
+    function createNoteCard(title, body, dateStr) {
+      const article = document.createElement('article');
+      article.className = 'note-card bg-surface-container-lowest border border-outline-variant/60 rounded-xl p-4 shadow-sm transition-shadow duration-200';
+      article.innerHTML = `
+        <h2 class="font-headline-sm text-headline-sm text-on-surface mb-1.5"></h2>
+        <p class="font-body-md text-body-md text-on-surface-variant line-clamp-3 mb-3"></p>
+        <div class="border-t border-outline-variant/40 pt-3 flex items-center justify-between gap-3">
+          <time class="font-label-sm text-label-sm text-on-surface-variant whitespace-nowrap">${dateStr}</time>
+          <div class="flex items-center gap-2.5">
+            <button type="button" class="edit-btn min-h-[36px] px-3.5 py-1.5 rounded-lg border border-outline-variant/70 bg-surface-container-lowest text-on-surface font-label-md text-label-md hover:bg-surface-container transition-colors duration-200">Edit</button>
+            <button type="button" class="delete-btn min-h-[36px] px-3.5 py-1.5 rounded-lg border border-error/40 bg-surface-container-lowest text-error font-label-md text-label-md hover:bg-error-container/40 transition-colors duration-200">Delete</button>
+          </div>
+        </div>
+      `;
+      article.querySelector('h2').textContent = title;
+      article.querySelector('p').textContent = body;
+      return article;
+    }
+
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const title = titleInput.value.trim();
+      const body = bodyInput.value.trim();
+      if (!title || !body) return;
+
+      const today = new Date().toLocaleDateString('en-US', {
+        month: 'short',
+        day: 'numeric',
+        year: 'numeric'
+      });
+
+      const card = createNoteCard(title, body, today);
+      notesList.prepend(card);
+      form.reset();
+    });
+
+    notesList.addEventListener('click', (e) => {
+      const deleteBtn = e.target.closest('.delete-btn');
+      if (deleteBtn) {
+        deleteBtn.closest('.note-card').remove();
+        return;
+      }
+
+      const editBtn = e.target.closest('.edit-btn');
+      if (editBtn) {
+        const card = editBtn.closest('.note-card');
+        titleInput.value = card.querySelector('h2').textContent;
+        bodyInput.value = card.querySelector('p').textContent.trim();
+        card.remove();
+        titleInput.focus();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+    });
+
+    sortSelect.addEventListener('change', () => {
+      const cards = Array.from(notesList.querySelectorAll('.note-card'));
+      if (sortSelect.value === 'title') {
+        cards.sort((a, b) => a.querySelector('h2').textContent.localeCompare(b.querySelector('h2').textContent));
+      } else if (sortSelect.value === 'oldest') {
+        cards.reverse();
+      }
+      cards.forEach((card) => notesList.appendChild(card));
+    });
+  </script>
+</body></html>

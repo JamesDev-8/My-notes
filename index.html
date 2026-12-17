@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Notes</title>
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <script src="js/utils.js" defer></script>
+  <script src="js/supabase.js" defer></script>
+  <script src="js/storage.js" defer></script>
+  <script src="js/state.js" defer></script>
+  <script src="js/view.js" defer></script>
+  <script src="js/controller.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <div id="storage-warning" class="storage-banner" role="alert" hidden>
+      <span id="storage-warning-text">Could not save changes. Check your connection or browser storage settings.</span>
+    </div>
+
+    <header class="app-header">
+      <div class="app-header__inner">
+        <div class="app-header__brand">
+          <span class="brand-mark" aria-hidden="true">
+            <svg
+              class="app-header__icon"
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M2 6h6a4 4 0 0 1 4 4v10a3 3 0 0 0-3-3H2z" />
+              <path d="M22 6h-6a4 4 0 0 0-4 4v10a3 3 0 0 1 3-3h7z" />
+            </svg>
+          </span>
+          <h1 class="app-header__title">My Notes</h1>
+          <span id="notes-count-badge" class="count-badge" aria-live="polite" hidden>0 notes</span>
+        </div>
+
+        <div class="app-header__controls">
+          <span id="sync-status-pill" class="status-pill" hidden>
+            <span class="status-pill__dot" aria-hidden="true"></span>
+            <span id="sync-status-text">Saved locally</span>
+          </span>
+
+          <div id="user-chip" class="user-chip" hidden>
+            <span id="user-avatar" class="user-chip__avatar" aria-hidden="true">U</span>
+            <span id="user-name" class="user-chip__name"></span>
+          </div>
+
+          <button type="button" id="auth-open-btn" class="btn btn--theme" hidden>Sign in</button>
+          <button type="button" id="logout-btn" class="btn btn--theme" hidden>Sign out</button>
+
+          <button
+            type="button"
+            id="theme-toggle"
+            class="btn btn--theme"
+            aria-label="Switch to dark mode"
+            aria-pressed="false"
+          >
+            <svg
+              id="theme-icon-moon"
+              class="btn__icon"
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+            </svg>
+            <svg
+              id="theme-icon-sun"
+              class="btn__icon"
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+              hidden
+            >
+              <circle cx="12" cy="12" r="5" />
+              <line x1="12" y1="1" x2="12" y2="3" />
+              <line x1="12" y1="21" x2="12" y2="23" />
+              <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+              <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+              <line x1="1" y1="12" x2="3" y2="12" />
+              <line x1="21" y1="12" x2="23" y2="12" />
+              <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+              <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+            </svg>
+            <span id="theme-label">Dark mode</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Authentication Screen (matches My Notes card & theme system) -->
+    <section id="auth-view" class="auth-view" aria-label="Account authentication">
+      <div class="auth-card">
+        <div class="auth-card__header">
+          <span class="brand-mark brand-mark--lg" aria-hidden="true">
+            <svg
+              width="22"
+              height="22"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M2 6h6a4 4 0 0 1 4 4v10a3 3 0 0 0-3-3H2z" />
+              <path d="M22 6h-6a4 4 0 0 0-4 4v10a3 3 0 0 1 3-3h7z" />
+            </svg>
+          </span>
+          <div>
+            <h2 id="auth-heading" class="auth-card__title">Welcome back</h2>
+            <p id="auth-subtitle" class="auth-card__subtitle">Sign in to sync your notes securely across devices.</p>
+          </div>
+        </div>
+
+        <div id="auth-tabs" class="auth-tabs" role="tablist" aria-label="Authentication mode">
+          <button
+            type="button"
+            id="tab-signin"
+            class="auth-tab is-active"
+            role="tab"
+            aria-selected="true"
+            data-auth-mode="signin"
+          >
+            Sign in
+          </button>
+          <button
+            type="button"
+            id="tab-signup"
+            class="auth-tab"
+            role="tab"
+            aria-selected="false"
+            data-auth-mode="signup"
+          >
+            Create account
+          </button>
+        </div>
+
+        <form id="auth-form" class="auth-form" novalidate>
+          <div id="auth-name-field" class="field" hidden>
+            <label class="field__label" for="auth-name">Display name</label>
+            <input
+              id="auth-name"
+              class="field__input"
+              type="text"
+              maxlength="100"
+              placeholder="How should we call you?"
+              autocomplete="name"
+            />
+          </div>
+
+          <div class="field">
+            <label class="field__label" for="auth-email">Email</label>
+            <input
+              id="auth-email"
+              class="field__input"
+              type="email"
+              placeholder="you@example.com"
+              autocomplete="email"
+              required
+            />
+          </div>
+
+          <div class="field">
+            <label class="field__label" for="auth-password">Password</label>
+            <div class="password-field">
+              <input
+                id="auth-password"
+                class="field__input password-field__input"
+                type="password"
+                minlength="6"
+                placeholder="At least 6 characters"
+                autocomplete="current-password"
+                required
+              />
+              <button
+                type="button"
+                id="password-toggle"
+                class="password-field__toggle"
+                aria-label="Show password"
+                aria-pressed="false"
+              >
+                Show
+              </button>
+            </div>
+          </div>
+
+          <p id="auth-error" class="form-error" role="alert" hidden></p>
+          <p id="auth-info" class="form-info" role="status" hidden></p>
+
+          <button type="submit" id="auth-submit-btn" class="btn btn--primary btn--full">Sign in</button>
+        </form>
+
+        <div class="auth-divider"><span>or</span></div>
+
+        <button type="button" id="guest-btn" class="btn btn--secondary btn--full">
+          Continue without account (saved locally)
+        </button>
+      </div>
+    </section>
+
+    <!-- Main Notes Workspace -->
+    <main id="workspace-view" class="app-main" hidden>
+      <!-- Left Sidebar: Saved Notes -->
+      <aside class="notes-sidebar" aria-label="Saved notes sidebar">
+        <div class="sidebar-panel">
+          <div class="sidebar-panel__header">
+            <h2 class="sidebar-panel__title">Notes</h2>
+            <label class="sort-control" for="sort-select">
+              <span class="sort-control__label">Sort</span>
+              <select id="sort-select" class="sort-control__select" aria-label="Sort notes">
+                <option value="newest">Newest first</option>
+                <option value="oldest">Oldest first</option>
+                <option value="title">Title A–Z</option>
+                <option value="custom">Custom order</option>
+              </select>
+            </label>
+          </div>
+
+          <div id="notes-container" class="notes-list" aria-live="polite"></div>
+
+          <div id="empty-state" class="empty-state" hidden>
+            <svg
+              class="empty-state__icon"
+              width="36"
+              height="36"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+              <polyline points="14 2 14 8 20 8" />
+              <line x1="16" y1="13" x2="8" y2="13" />
+              <line x1="16" y1="17" x2="8" y2="17" />
+            </svg>
+            <p class="empty-state__title">No notes yet. Add your first one.</p>
+            <p class="empty-state__subtitle">Write on the right and your notes will appear here.</p>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Right Workspace: Create / Edit Note -->
+      <section class="composer-section" aria-label="Create or edit a note">
+        <form id="note-form" class="note-form" novalidate>
+          <div class="note-form__header">
+            <span id="form-mode-badge" class="mode-badge">New note</span>
+            <span class="note-form__hint">Click a note to expand · Drag to reorder</span>
+          </div>
+
+          <div class="field">
+            <label class="field__label" for="note-title">Title</label>
+            <input
+              id="note-title"
+              class="field__input"
+              type="text"
+              maxlength="100"
+              placeholder="Give your note a title..."
+              autocomplete="off"
+            />
+          </div>
+
+          <div class="field">
+            <label class="field__label" for="note-content">Note</label>
+            <textarea
+              id="note-content"
+              class="field__textarea"
+              rows="9"
+              placeholder="Write your note here..."
+            ></textarea>
+          </div>
+
+          <p id="form-error" class="form-error" role="alert" hidden></p>
+
+          <div class="note-form__actions">
+            <button type="button" id="cancel-btn" class="btn btn--secondary" hidden>Cancel</button>
+            <button type="submit" id="save-btn" class="btn btn--primary">Add note</button>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>My Notes â€” Delete Confirmation</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-primary-fixed-variant": "#003fa5",
+            "on-tertiary-fixed-variant": "#8f0d19",
+            "secondary": "#575e6f",
+            "error-container": "#ffdad6",
+            "on-primary-container": "#d0daff",
+            "on-secondary-fixed": "#141c2a",
+            "on-primary-fixed": "#00184a",
+            "surface-container-highest": "#e2e2e4",
+            "on-surface-variant": "#434653",
+            "on-tertiary": "#ffffff",
+            "tertiary-fixed": "#ffdad7",
+            "inverse-primary": "#b3c5ff",
+            "secondary-fixed": "#dbe2f7",
+            "surface-dim": "#d9dadc",
+            "primary-fixed-dim": "#b3c5ff",
+            "surface-variant": "#e2e2e4",
+            "surface-container-high": "#e8e8ea",
+            "tertiary-container": "#b32c2f",
+            "secondary-container": "#dbe2f7",
+            "surface-bright": "#f9f9fb",
+            "on-primary": "#ffffff",
+            "on-error": "#ffffff",
+            "error": "#ba1a1a",
+            "on-secondary": "#ffffff",
+            "primary-container": "#2b59c3",
+            "surface": "#f9f9fb",
+            "on-background": "#1a1c1d",
+            "on-tertiary-fixed": "#410005",
+            "primary": "#0040a8",
+            "outline": "#747684",
+            "on-tertiary-container": "#ffcfcc",
+            "outline-variant": "#c3c6d5",
+            "surface-container-lowest": "#ffffff",
+            "inverse-surface": "#2f3132",
+            "on-surface": "#1a1c1d",
+            "inverse-on-surface": "#f0f0f2",
+            "surface-container": "#edeef0",
+            "secondary-fixed-dim": "#bfc6da",
+            "on-error-container": "#93000a",
+            "tertiary": "#910f1b",
+            "surface-tint": "#2958c2",
+            "primary-fixed": "#dbe1ff",
+            "background": "#f9f9fb",
+            "tertiary-fixed-dim": "#ffb3ae",
+            "on-secondary-fixed-variant": "#3f4757",
+            "on-secondary-container": "#5c6475",
+            "surface-container-low": "#f3f3f5"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-xs": "0.25rem",
+            "space-lg": "1.5rem",
+            "space-sm": "0.5rem",
+            "gutter": "1rem",
+            "space-md": "1rem",
+            "space-xl": "2rem",
+            "margin": "1.5rem"
+          },
+          "fontFamily": {
+            "body-sm": [
+              "Manrope"
+            ],
+            "label-lg": [
+              "Manrope"
+            ],
+            "headline-sm": [
+              "Plus Jakarta Sans"
+            ],
+            "headline-lg-mobile": [
+              "Plus Jakarta Sans"
+            ],
+            "body-lg": [
+              "Manrope"
+            ],
+            "headline-md": [
+              "Plus Jakarta Sans"
+            ],
+            "headline-lg": [
+              "Plus Jakarta Sans"
+            ],
+            "label-md": [
+              "Manrope"
+            ],
+            "body-md": [
+              "Manrope"
+            ],
+            "label-sm": [
+              "Manrope"
+            ]
+          },
+          "fontSize": {
+            "body-sm": [
+              "13px",
+              {
+                "lineHeight": "20px",
+                "fontWeight": "400"
+              }
+            ],
+            "label-lg": [
+              "14px",
+              {
+                "lineHeight": "20px",
+                "fontWeight": "600"
+              }
+            ],
+            "headline-sm": [
+              "18px",
+              {
+                "lineHeight": "26px",
+                "letterSpacing": "-0.005em",
+                "fontWeight": "600"
+              }
+            ],
+            "headline-lg-mobile": [
+              "28px",
+              {
+                "lineHeight": "36px",
+                "letterSpacing": "-0.015em",
+                "fontWeight": "700"
+              }
+            ],
+            "body-lg": [
+              "16px",
+              {
+                "lineHeight": "26px",
+                "fontWeight": "400"
+              }
+            ],
+            "headline-md": [
+              "24px",
+              {
+                "lineHeight": "32px",
+                "letterSpacing": "-0.01em",
+                "fontWeight": "600"
+              }
+            ],
+            "headline-lg": [
+              "36px",
+              {
+                "lineHeight": "44px",
+                "letterSpacing": "-0.02em",
+                "fontWeight": "700"
+              }
+            ],
+            "label-md": [
+              "12px",
+              {
+                "lineHeight": "16px",
+                "letterSpacing": "0.02em",
+                "fontWeight": "600"
+              }
+            ],
+            "body-md": [
+              "14px",
+              {
+                "lineHeight": "22px",
+                "fontWeight": "400"
+              }
+            ],
+            "label-sm": [
+              "11px",
+              {
+                "lineHeight": "14px",
+                "letterSpacing": "0.03em",
+                "fontWeight": "500"
+              }
+            ]
+          }
+        },
+      },
+    }
+  </script>
+</head>
+<body class="bg-surface text-on-surface font-body-md text-body-md antialiased min-h-screen relative overflow-hidden">
+<!-- Background Layer: "My Notes" Workspace -->
+<div aria-hidden="true" class="min-h-screen flex flex-col select-none">
+<!-- TopNavBar -->
+<header class="w-full bg-surface-container-lowest shadow-sm border-b border-outline-variant">
+<div class="flex justify-between items-center w-full max-w-6xl mx-auto px-6 py-4">
+<div class="flex items-center gap-3">
+<h1 class="text-headline-md font-headline-md text-on-surface">My Notes</h1>
+<span class="px-2.5 py-0.5 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm border border-outline-variant">6 notes</span>
+</div>
+<div class="flex items-center gap-3">
+<button class="flex items-center gap-2 px-3 py-1.5 rounded-lg bg-surface-container-lowest border border-outline-variant text-on-surface font-label-md text-label-md" type="button">
+<span class="text-on-surface-variant">Sort by:</span>
+<span>Newest first</span>
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant">expand_more</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Main Workspace Content -->
+<main class="w-full max-w-6xl mx-auto px-6 py-8 space-y-8 flex-1">
+<!-- Create Note Form Card -->
+<section class="bg-surface-container-lowest border border-outline-variant rounded-xl p-6 shadow-sm">
+<div class="space-y-4">
+<input class="w-full bg-transparent border-0 border-b border-outline-variant/60 pb-2 text-headline-sm font-headline-sm text-on-surface placeholder:text-outline focus:ring-0" placeholder="Note title..." type="text" value=""/>
+<textarea class="w-full bg-transparent border-0 p-0 text-body-md font-body-md text-on-surface placeholder:text-outline resize-none focus:ring-0" placeholder="Write your thoughts here..." rows="2"></textarea>
+<div class="flex items-center justify-between pt-2 border-t border-outline-variant/50">
+<div class="flex items-center gap-2">
+<span class="px-2.5 py-1 rounded-full bg-surface text-on-secondary-container font-label-sm text-label-sm border border-outline-variant">Personal</span>
+<span class="px-2.5 py-1 rounded-full bg-surface text-on-secondary-container font-label-sm text-label-sm border border-outline-variant">Work</span>
+</div>
+<button class="px-4 py-2 rounded-lg bg-primary-container text-on-primary font-label-lg text-label-lg" type="button">
+              Save note
+            </button>
+</div>
+</div>
+</section>
+<!-- 3-Column Notes Grid -->
+<section class="grid grid-cols-1 md:grid-cols-3 gap-4">
+<!-- Note 1: Shopping list (target of deletion) -->
+<article class="bg-surface-container-lowest border border-primary-container/40 rounded-xl p-5 shadow-sm flex flex-col justify-between gap-4">
+<div class="space-y-2">
+<div class="flex items-start justify-between gap-2">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Shopping list</h2>
+<span class="material-symbols-outlined text-[18px] text-error">delete</span>
+</div>
+<p class="font-body-md text-body-md text-on-secondary-container line-clamp-2">
+              Oat milk, sourdough bread, espresso beans, avocados, sparkling water, and olive oil.
+            </p>
+</div>
+<div class="flex items-center justify-between pt-2 border-t border-outline-variant/40">
+<span class="font-label-sm text-label-sm text-outline">Today, 10:42 AM</span>
+<span class="px-2 py-0.5 rounded-full bg-surface text-on-secondary-container font-label-sm text-label-sm border border-outline-variant">Personal</span>
+</div>
+</article>
+<!-- Note 2 -->
+<article class="bg-surface-container-lowest border border-outline-variant rounded-xl p-5 shadow-sm flex flex-col justify-between gap-4">
+<div class="space-y-2">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Q3 Product Roadmap</h2>
+<p class="font-body-md text-body-md text-on-secondary-container line-clamp-2">
+              Focus on offline sync reliability, keyboard shortcuts for power users, and export to Markdown.
+            </p>
+</div>
+<div class="flex items-center justify-between pt-2 border-t border-outline-variant/40">
+<span class="font-label-sm text-label-sm text-outline">Yesterday</span>
+<span class="px-2 py-0.5 rounded-full bg-surface text-on-secondary-container font-label-sm text-label-sm border border-outline-variant">Work</span>
+</div>
+</article>
+<!-- Note 3 -->
+<article class="bg-surface-container-lowest border border-outline-variant rounded-xl p-5 shadow-sm flex flex-col justify-between gap-4">
+<div class="space-y-2">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Book Recommendations</h2>
+<p class="font-body-md text-body-md text-on-secondary-container line-clamp-2">
+              The Creative Act by Rick Rubin, Designing Data-Intensive Applications, and Four Thousand Weeks.
+            </p>
+</div>
+<div class="flex items-center justify-between pt-2 border-t border-outline-variant/40">
+<span class="font-label-sm text-label-sm text-outline">Oct 24</span>
+<span class="px-2 py-0.5 rounded-full bg-surface text-on-secondary-container font-label-sm text-label-sm border border-outline-variant">Reading</span>
+</div>
+</article>
+<!-- Note 4 -->
+<article class="bg-surface-container-lowest border border-outline-variant rounded-xl p-5 shadow-sm flex flex-col justify-between gap-4">
+<div class="space-y-2">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Weekly Reflection</h2>
+<p class="font-body-md text-body-md text-on-secondary-container line-clamp-2">
+              Deep work mornings made a noticeable difference. Keep notifications muted until 11:30 AM.
+            </p>
+</div>
+<div class="flex items-center justify-between pt-2 border-t border-outline-variant/40">
+<span class="font-label-sm text-label-sm text-outline">Oct 21</span>
+<span class="px-2 py-0.5 rounded-full bg-surface text-on-secondary-container font-label-sm text-label-sm border border-outline-variant">Journal</span>
+</div>
+</article>
+<!-- Note 5 -->
+<article class="bg-surface-container-lowest border border-outline-variant rounded-xl p-5 shadow-sm flex flex-col justify-between gap-4">
+<div class="space-y-2">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Design System Tokens</h2>
+<p class="font-body-md text-body-md text-on-secondary-container line-clamp-2">
+              Maintain crisp 1px borders and subtle ambient shadows. Avoid heavy visual clutter in editors.
+            </p>
+</div>
+<div class="flex items-center justify-between pt-2 border-t border-outline-variant/40">
+<span class="font-label-sm text-label-sm text-outline">Oct 18</span>
+<span class="px-2 py-0.5 rounded-full bg-surface text-on-secondary-container font-label-sm text-label-sm border border-outline-variant">Design</span>
+</div>
+</article>
+<!-- Note 6 -->
+<article class="bg-surface-container-lowest border border-outline-variant rounded-xl p-5 shadow-sm flex flex-col justify-between gap-4">
+<div class="space-y-2">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Meeting Notes: Sync</h2>
+<p class="font-body-md text-body-md text-on-secondary-container line-clamp-2">
+              Confirmed API contract for note search endpoint. Follow up with backend team on pagination.
+            </p>
+</div>
+<div class="flex items-center justify-between pt-2 border-t border-outline-variant/40">
+<span class="font-label-sm text-label-sm text-outline">Oct 15</span>
+<span class="px-2 py-0.5 rounded-full bg-surface text-on-secondary-container font-label-sm text-label-sm border border-outline-variant">Work</span>
+</div>
+</article>
+</section>
+</main>
+</div>
+<!-- Semi-transparent Dark Overlay Backdrop -->
+<div aria-labelledby="delete-dialog-title" aria-modal="true" class="fixed inset-0 z-40 bg-on-surface/45 backdrop-blur-[2px] flex items-center justify-center p-4" role="dialog">
+<!-- Centered Confirmation Dialog (420px wide, 24px padding, 10px/rounded-xl radius) -->
+<div class="w-full max-w-[420px] bg-surface-container-lowest rounded-xl p-6 shadow-2xl border border-outline-variant/60">
+<!-- Top-left small circular icon badge -->
+<div class="w-10 h-10 rounded-full bg-error-container/60 flex items-center justify-center text-error mb-4">
+<span class="material-symbols-outlined text-[20px]">delete</span>
+</div>
+<!-- Dialog Title -->
+<h2 class="font-headline-sm text-headline-sm text-on-surface mb-2" id="delete-dialog-title">
+        Delete this note?
+      </h2>
+<!-- Clear Body Copy -->
+<p class="font-body-md text-body-md text-on-secondary-container mb-6">
+        "Shopping list" will be permanently removed from this browser. This action cannot be undone.
+      </p>
+<!-- Action Row at bottom-right (12px gap) -->
+<div class="flex items-center justify-end gap-3">
+<button class="px-4 py-2 rounded-lg border border-outline-variant bg-surface-container-lowest text-on-surface font-label-lg text-label-lg hover:bg-surface-container transition-colors duration-200" type="button">
+          Cancel
+        </button>
+<button class="px-4 py-2 rounded-lg bg-error text-on-error font-label-lg text-label-lg hover:bg-tertiary transition-colors duration-200 shadow-sm" type="button">
+          Delete note
+        </button>
+</div>
+</div>
+</div>
+</body></html>

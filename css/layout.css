@@ -1,0 +1,107 @@
+/* ==========================================================================
+   Layout: Sticky Header, Left Notes Sidebar, and Main Editor Workspace
+   ========================================================================== */
+
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  width: 100%;
+  background-color: var(--header-bg);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--outline);
+  transition: background-color var(--transition), border-color var(--transition);
+}
+
+.app-header__inner {
+  width: 100%;
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: var(--gap-md) var(--gap);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--gap-sm);
+}
+
+.app-header__brand {
+  display: flex;
+  align-items: center;
+  gap: var(--gap-sm);
+  min-width: 0;
+}
+
+.app-header__controls {
+  display: flex;
+  align-items: center;
+  gap: var(--gap-sm);
+  flex-shrink: 0;
+}
+
+.app-main {
+  width: 100%;
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: var(--gap) var(--gap) var(--gap-xl);
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--gap-lg);
+  align-items: start;
+}
+
+/* On mobile, composer appears first so creating a note is immediate */
+.composer-section {
+  order: 1;
+  width: 100%;
+}
+
+.notes-sidebar {
+  order: 2;
+  width: 100%;
+}
+
+@media (min-width: 900px) {
+  .app-header__inner {
+    padding: 14px var(--gap-lg);
+  }
+
+  .app-header__brand {
+    gap: var(--gap-md);
+  }
+
+  .app-main {
+    padding: var(--gap-lg);
+    grid-template-columns: 370px minmax(0, 1fr);
+    gap: var(--gap-lg);
+  }
+
+  /* On desktop, notes sit in their dedicated left sidebar */
+  .notes-sidebar {
+    order: 1;
+    position: sticky;
+    top: 84px;
+  }
+
+  .composer-section {
+    order: 2;
+    position: sticky;
+    top: 84px;
+  }
+}
+
+.auth-view {
+  flex: 1;
+  width: 100%;
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: var(--gap-lg) var(--gap);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

@@ -1,0 +1,10 @@
+# Local MCP config containing API keys
+mcp_config.json
+
+# Environment files
+.env
+.env.*
+
+# OS / editor junk
+.DS_Store
+Thumbs.db

@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>My Notes</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "surface-container-high": "#e8e8ea",
+            "tertiary": "#910f1b",
+            "tertiary-container": "#b32c2f",
+            "primary-fixed": "#dbe1ff",
+            "surface-container-highest": "#e2e2e4",
+            "outline-variant": "#c3c6d5",
+            "surface-tint": "#2958c2",
+            "on-error": "#ffffff",
+            "on-background": "#1a1c1d",
+            "on-error-container": "#93000a",
+            "surface-bright": "#f9f9fb",
+            "surface-container-low": "#f3f3f5",
+            "on-secondary-fixed-variant": "#3f4757",
+            "primary-container": "#2b59c3",
+            "error-container": "#ffdad6",
+            "inverse-surface": "#2f3132",
+            "tertiary-fixed-dim": "#ffb3ae",
+            "on-primary-fixed-variant": "#003fa5",
+            "on-tertiary-container": "#ffcfcc",
+            "on-secondary-container": "#5c6475",
+            "surface-container": "#edeef0",
+            "on-secondary-fixed": "#141c2a",
+            "on-tertiary-fixed": "#410005",
+            "surface": "#f9f9fb",
+            "secondary-fixed": "#dbe2f7",
+            "secondary-fixed-dim": "#bfc6da",
+            "primary": "#0040a8",
+            "outline": "#747684",
+            "on-tertiary": "#ffffff",
+            "on-primary-fixed": "#00184a",
+            "on-surface-variant": "#434653",
+            "on-primary": "#ffffff",
+            "on-secondary": "#ffffff",
+            "surface-variant": "#e2e2e4",
+            "error": "#ba1a1a",
+            "on-tertiary-fixed-variant": "#8f0d19",
+            "inverse-primary": "#b3c5ff",
+            "surface-dim": "#d9dadc",
+            "secondary-container": "#dbe2f7",
+            "on-primary-container": "#d0daff",
+            "inverse-on-surface": "#f0f0f2",
+            "on-surface": "#1a1c1d",
+            "secondary": "#575e6f",
+            "background": "#f9f9fb",
+            "surface-container-lowest": "#ffffff",
+            "tertiary-fixed": "#ffdad7",
+            "primary-fixed-dim": "#b3c5ff"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-xs": "0.25rem",
+            "space-md": "1rem",
+            "gutter": "1rem",
+            "margin": "1.5rem",
+            "space-sm": "0.5rem",
+            "space-xl": "2rem",
+            "space-lg": "1.5rem"
+          },
+          "fontFamily": {
+            "headline-lg": [
+              "Plus Jakarta Sans"
+            ],
+            "body-lg": [
+              "Manrope"
+            ],
+            "body-sm": [
+              "Manrope"
+            ],
+            "label-sm": [
+              "Manrope"
+            ],
+            "label-md": [
+              "Manrope"
+            ],
+            "label-lg": [
+              "Manrope"
+            ],
+            "body-md": [
+              "Manrope"
+            ],
+            "headline-sm": [
+              "Plus Jakarta Sans"
+            ],
+            "headline-lg-mobile": [
+              "Plus Jakarta Sans"
+            ],
+            "headline-md": [
+              "Plus Jakarta Sans"
+            ]
+          },
+          "fontSize": {
+            "headline-lg": [
+              "36px",
+              {
+                "lineHeight": "44px",
+                "letterSpacing": "-0.02em",
+                "fontWeight": "700"
+              }
+            ],
+            "body-lg": [
+              "16px",
+              {
+                "lineHeight": "26px",
+                "fontWeight": "400"
+              }
+            ],
+            "body-sm": [
+              "13px",
+              {
+                "lineHeight": "20px",
+                "fontWeight": "400"
+              }
+            ],
+            "label-sm": [
+              "11px",
+              {
+                "lineHeight": "14px",
+                "letterSpacing": "0.03em",
+                "fontWeight": "500"
+              }
+            ],
+            "label-md": [
+              "12px",
+              {
+                "lineHeight": "16px",
+                "letterSpacing": "0.02em",
+                "fontWeight": "600"
+              }
+            ],
+            "label-lg": [
+              "14px",
+              {
+                "lineHeight": "20px",
+                "fontWeight": "600"
+              }
+            ],
+            "body-md": [
+              "14px",
+              {
+                "lineHeight": "22px",
+                "fontWeight": "400"
+              }
+            ],
+            "headline-sm": [
+              "18px",
+              {
+                "lineHeight": "26px",
+                "letterSpacing": "-0.005em",
+                "fontWeight": "600"
+              }
+            ],
+            "headline-lg-mobile": [
+              "28px",
+              {
+                "lineHeight": "36px",
+                "letterSpacing": "-0.015em",
+                "fontWeight": "700"
+              }
+            ],
+            "headline-md": [
+              "24px",
+              {
+                "lineHeight": "32px",
+                "letterSpacing": "-0.01em",
+                "fontWeight": "600"
+              }
+            ]
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 20;
+      vertical-align: middle;
+    }
+    .card-shadow {
+      box-shadow: 0 2px 8px rgba(31, 36, 48, 0.04);
+    }
+    .card-shadow:hover {
+      box-shadow: 0 6px 16px rgba(31, 36, 48, 0.08);
+    }
+    .dark .card-shadow {
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+    }
+  </style>
+</head>
+<body class="bg-background dark:bg-inverse-surface text-on-surface dark:text-inverse-on-surface font-body-md text-body-md min-h-screen transition-colors duration-200">
+<!-- Top Utility Header -->
+<header class="sticky top-0 z-30 w-full bg-surface-container-lowest dark:bg-inverse-surface shadow-sm dark:shadow-none transition-colors duration-200">
+<div class="flex flex-wrap justify-between items-center w-full max-w-6xl mx-auto px-6 py-4 gap-4">
+<!-- Left: Brand & Status -->
+<div class="flex items-center gap-3">
+<h1 class="text-headline-md font-headline-md font-bold tracking-tight text-on-surface dark:text-inverse-on-surface">My Notes</h1>
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-surface-container-low dark:bg-surface-container-high/10 text-on-surface-variant dark:text-surface-variant text-label-sm font-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-surface-tint"></span>
+          All changes saved
+        </span>
+</div>
+<!-- Center/Right Toolbar -->
+<div class="flex flex-wrap items-center gap-2.5">
+<!-- Search Bar -->
+<div class="relative flex items-center">
+<span class="material-symbols-outlined absolute left-3 text-on-surface-variant dark:text-surface-variant text-[18px] pointer-events-none">search</span>
+<input class="pl-9 pr-3 py-1.5 w-56 sm:w-64 rounded-lg bg-surface-container-low dark:bg-on-surface/40 border border-outline-variant dark:border-outline text-body-sm font-body-sm text-on-surface dark:text-inverse-on-surface placeholder:text-on-surface-variant focus:outline-none focus:ring-2 focus:ring-primary-container/20 focus:border-primary-container transition-all" id="searchInput" placeholder="Search notes..." type="text"/>
+</div>
+<!-- Sort Dropdown -->
+<div class="relative">
+<select aria-label="Sort notes" class="pl-3 pr-8 py-1.5 rounded-lg bg-surface-container-lowest dark:bg-on-surface/40 border border-outline-variant dark:border-outline text-label-lg font-label-lg text-on-surface dark:text-inverse-on-surface focus:outline-none focus:ring-2 focus:ring-primary-container/20 focus:border-primary-container cursor-pointer transition-colors" id="sortSelect">
+<option value="newest">Newest first</option>
+<option value="oldest">Oldest first</option>
+<option value="title">Title Aâ€“Z</option>
+</select>
+</div>
+<!-- Compact Secondary Buttons -->
+<button class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface-container-lowest dark:bg-on-surface/40 border border-outline-variant dark:border-outline text-label-lg font-label-lg text-on-surface dark:text-inverse-on-surface hover:bg-surface-container dark:hover:bg-surface-container-high/20 transition-colors duration-200" id="exportBtn" type="button">
+<span class="material-symbols-outlined text-[18px]">download</span>
+          Export
+        </button>
+<button class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface-container-lowest dark:bg-on-surface/40 border border-outline-variant dark:border-outline text-label-lg font-label-lg text-on-surface dark:text-inverse-on-surface hover:bg-surface-container dark:hover:bg-surface-container-high/20 transition-colors duration-200" id="importBtn" type="button">
+<span class="material-symbols-outlined text-[18px]">upload</span>
+          Import
+        </button>
+<!-- Dark Mode Toggle -->
+<button aria-label="Toggle Dark Mode" class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-surface-container-lowest dark:bg-on-surface/40 border border-outline-variant dark:border-outline text-on-surface-variant dark:text-inverse-on-surface hover:bg-surface-container dark:hover:bg-surface-container-high/20 transition-colors duration-200" id="themeToggleBtn" type="button">
+<span class="material-symbols-outlined text-[18px]" id="themeIcon">dark_mode</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="max-w-6xl mx-auto px-6 py-8 space-y-10">
+<!-- Enhanced Create Note Form Card -->
+<section aria-label="Create a new note" class="max-w-[740px] mx-auto">
+<form class="bg-surface-container-lowest dark:bg-on-surface/40 border border-outline-variant dark:border-outline rounded-xl p-5 card-shadow transition-all duration-200" id="createNoteForm">
+<!-- Title Input + Inline Char Counter -->
+<div class="flex items-center justify-between gap-3 pb-3 border-b border-outline-variant/60 dark:border-outline/50">
+<input class="w-full bg-transparent border-0 p-0 text-headline-sm font-headline-sm text-on-surface dark:text-inverse-on-surface placeholder:text-on-surface-variant/70 focus:ring-0 focus:outline-none" id="noteTitleInput" maxlength="100" placeholder="Title" type="text"/>
+<span class="shrink-0 text-label-sm font-label-sm text-on-surface-variant dark:text-surface-variant" id="titleCounter">0 / 100</span>
+</div>
+<!-- Note Textarea -->
+<div class="pt-3">
+<textarea class="w-full bg-transparent border-0 p-0 resize-none text-body-md font-body-md text-on-surface dark:text-inverse-on-surface placeholder:text-on-surface-variant/70 focus:ring-0 focus:outline-none" id="noteBodyInput" placeholder="Take a note..." rows="3"></textarea>
+</div>
+<!-- Bottom Bar: Color Label Dots, Char Counter & Primary Action -->
+<div class="flex flex-wrap items-center justify-between gap-4 pt-3 mt-2 border-t border-outline-variant/40 dark:border-outline/40">
+<!-- Color Label Selector Dots -->
+<div aria-label="Note color label" class="flex items-center gap-2" role="radiogroup">
+<button class="color-dot w-5 h-5 rounded-full bg-surface-container-lowest border border-outline-variant ring-2 ring-primary-container ring-offset-2 transition-transform hover:scale-110" data-color="default" title="Default" type="button"></button>
+<button class="color-dot w-5 h-5 rounded-full bg-primary-fixed border border-primary/30 transition-transform hover:scale-110" data-color="blue" title="Blue" type="button"></button>
+<button class="color-dot w-5 h-5 rounded-full bg-secondary-fixed border border-secondary/30 transition-transform hover:scale-110" data-color="amber" title="Amber" type="button"></button>
+<button class="color-dot w-5 h-5 rounded-full bg-surface-container-high border border-outline/40 transition-transform hover:scale-110" data-color="green" title="Green" type="button"></button>
+<button class="color-dot w-5 h-5 rounded-full bg-tertiary-fixed border border-tertiary/30 transition-transform hover:scale-110" data-color="rose" title="Rose" type="button"></button>
+</div>
+<!-- Right: Char Counter & Add Note Button -->
+<div class="flex items-center gap-4 ml-auto">
+<span class="text-label-sm font-label-sm text-on-surface-variant dark:text-surface-variant" id="bodyCounter">0 chars</span>
+<button class="px-4 py-2 rounded-lg bg-primary-container hover:bg-primary text-on-primary text-label-lg font-label-lg transition-colors duration-200" type="submit">
+              Add note
+            </button>
+</div>
+</div>
+</form>
+</section>
+<!-- Pinned Notes Section -->
+<section aria-labelledby="pinned-heading" class="space-y-3">
+<h2 class="text-label-md font-label-md uppercase tracking-wider text-on-surface-variant dark:text-surface-variant" id="pinned-heading">PINNED</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4" id="pinnedGrid">
+<!-- Pinned Card 1 -->
+<article class="note-card group relative bg-surface-container-lowest dark:bg-on-surface/40 border border-outline-variant dark:border-outline border-l-4 border-l-primary-container rounded-xl p-5 card-shadow transition-all duration-200 flex flex-col justify-between gap-4" data-date="2025-05-12" data-pinned="true" data-title="Project Milestones">
+<div>
+<div class="flex items-start justify-between gap-3">
+<h3 class="text-headline-sm font-headline-sm text-on-surface dark:text-inverse-on-surface">Project Milestones</h3>
+<button aria-label="Unpin note" class="pin-btn text-primary-container hover:text-primary transition-colors" title="Unpin" type="button">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">push_pin</span>
+</button>
+</div>
+<p class="mt-2 text-body-md font-body-md text-on-surface-variant dark:text-surface-variant line-clamp-2">
+              Finalize Q2 design system tokens, complete accessibility audit for keyboard navigation, and ship the desktop keyboard shortcuts guide.
+            </p>
+</div>
+<div class="flex items-center justify-between pt-3 border-t border-outline-variant/40 dark:border-outline/40">
+<span class="text-label-sm font-label-sm text-on-surface-variant dark:text-surface-variant">May 12, 2025</span>
+<div class="flex items-center gap-3">
+<button class="text-label-md font-label-md text-on-surface-variant hover:text-primary-container transition-colors" type="button">Edit</button>
+<button class="delete-btn text-label-md font-label-md text-error hover:text-tertiary transition-colors" type="button">Delete</button>
+</div>
+</div>
+</article>
+<!-- Pinned Card 2 -->
+<article class="note-card group relative bg-surface-container-lowest dark:bg-on-surface/40 border border-outline-variant dark:border-outline border-l-4 border-l-primary-container rounded-xl p-5 card-shadow transition-all duration-200 flex flex-col justify-between gap-4" data-date="2025-05-10" data-pinned="true" data-title="Shopping list">
+<div>
+<div class="flex items-start justify-between gap-3">
+<h3 class="text-headline-sm font-headline-sm text-on-surface dark:text-inverse-on-surface">Shopping list</h3>
+<button aria-label="Unpin note" class="pin-btn text-primary-container hover:text-primary transition-colors" title="Unpin" type="button">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">push_pin</span>
+</button>
+</div>
+<p class="mt-2 text-body-md font-body-md text-on-surface-variant dark:text-surface-variant line-clamp-2">
+              Oat milk, Ethiopian coffee beans, sourdough loaf, fresh basil, cherry tomatoes, and sparkling water for the weekend.
+            </p>
+</div>
+<div class="flex items-center justify-between pt-3 border-t border-outline-variant/40 dark:border-outline/40">
+<span class="text-label-sm font-label-sm text-on-surface-variant dark:text-surface-variant">May 10, 2025</span>
+<div class="flex items-center gap-3">
+<button class="text-label-md font-label-md text-on-surface-variant hover:text-primary-container transition-colors" type="button">Edit</button>
+<button class="delete-btn text-label-md font-label-md text-error hover:text-tertiary transition-colors" type="button">Delete</button>
+</div>
+</div>
+</article>
+</div>
+</section>
+<!-- All Notes Grid Section -->
+<section aria-labelledby="others-heading" class="space-y-3">
+<h2 class="text-label-md font-label-md uppercase tracking-wider text-on-surface-variant dark:text-surface-variant" id="others-heading">OTHERS</h2>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4" id="othersGrid">
+<!-- Note Card 1 -->
+<article class="note-card bg-surface-container-lowest dark:bg-on-surface/40 border border-outline-variant dark:border-outline rounded-xl p-5 card-shadow transition-all duration-200 flex flex-col justify-between gap-4" data-date="2025-05-09" data-pinned="false" data-title="Architecture Review">
+<div>
+<div class="flex items-start justify-between gap-2">
+<span class="inline-block px-2.5 py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed-variant text-label-sm font-label-sm">Work</span>
+<button aria-label="Pin note" class="pin-btn text-on-surface-variant/60 hover:text-primary-container transition-colors" title="Pin" type="button">
+<span class="material-symbols-outlined text-[18px]">push_pin</span>
+</button>
+</div>
+<h3 class="mt-3 text-headline-sm font-headline-sm text-on-surface dark:text-inverse-on-surface">Architecture Review</h3>
+<p class="mt-1.5 text-body-md font-body-md text-on-surface-variant dark:text-surface-variant line-clamp-2">
+              Evaluate local-first sync engine options and IndexedDB caching strategies for offline note editing.
+            </p>
+</div>
+<div class="flex items-center justify-between pt-3 border-t border-outline-variant/40 dark:border-outline/40">
+<span class="text-label-sm font-label-sm text-on-surface-variant dark:text-surface-variant">May 9, 2025</span>
+<div class="flex items-center gap-3">
+<button class="text-label-md font-label-md text-on-surface-variant hover:text-primary-container transition-colors" type="button">Edit</button>
+<button class="delete-btn text-label-md font-label-md text-error hover:text-tertiary transition-colors" type="button">Delete</button>
+</div>
+</div>
+</article>
+<!-- Note Card 2 -->
+<article class="note-card bg-surface-container-lowest dark:bg-on-surface/40 border border-outline-variant dark:border-outline rounded-xl p-5 card-shadow transition-all duration-200 flex flex-col justify-between gap-4" data-date="2025-05-07" data-pinned="false" data-title="Cognitive Load Notes">
+<div>
+<div class="flex items-start justify-between gap-2">
+<span class="inline-block px-2.5 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed-variant text-label-sm font-label-sm">Study</span>
+<button aria-label="Pin note" class="pin-btn text-on-surface-variant/60 hover:text-primary-container transition-colors" title="Pin" type="button">
+<span class="material-symbols-outlined text-[18px]">push_pin</span>
+</button>
+</div>
+<h3 class="mt-3 text-headline-sm font-headline-sm text-on-surface dark:text-inverse-on-surface">Cognitive Load Notes</h3>
+<p class="mt-1.5 text-body-md font-body-md text-on-surface-variant dark:text-surface-variant line-clamp-2">
+              Key takeaways from Miller's Law: group related actions into clear visual clusters and limit primary choices.
+            </p>
+</div>
+<div class="flex items-center justify-between pt-3 border-t border-outline-variant/40 dark:border-outline/40">
+<span class="text-label-sm font-label-sm text-on-surface-variant dark:text-surface-variant">May 7, 2025</span>
+<div class="flex items-center gap-3">
+<button class="text-label-md font-label-md text-on-surface-variant hover:text-primary-container transition-colors" type="button">Edit</button>
+<button class="delete-btn text-label-md font-label-md text-error hover:text-tertiary transition-colors" type="button">Delete</button>
+</div>
+</div>
+</article>
+<!-- Note Card 3 -->
+<article class="note-card bg-surface-container-lowest dark:bg-on-surface/40 border border-outline-variant dark:border-outline rounded-xl p-5 card-shadow transition-all duration-200 flex flex-col justify-between gap-4" data-date="2025-05-04" data-pinned="false" data-title="Weekend Reading">
+<div>
+<div class="flex items-start justify-between gap-2">
+<span class="inline-block px-2.5 py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed-variant text-label-sm font-label-sm">Personal</span>
+<button aria-label="Pin note" class="pin-btn text-on-surface-variant/60 hover:text-primary-container transition-colors" title="Pin" type="button">
+<span class="material-symbols-outlined text-[18px]">push_pin</span>
+</button>
+</div>
+<h3 class="mt-3 text-headline-sm font-headline-sm text-on-surface dark:text-inverse-on-surface">Weekend Reading</h3>
+<p class="mt-1.5 text-body-md font-body-md text-on-surface-variant dark:text-surface-variant line-clamp-2">
+              Finish chapters 4â€“6 of The Design of Everyday Things and jot down examples of natural mapping.
+            </p>
+</div>
+<div class="flex items-center justify-between pt-3 border-t border-outline-variant/40 dark:border-outline/40">
+<span class="text-label-sm font-label-sm text-on-surface-variant dark:text-surface-variant">May 4, 2025</span>
+<div class="flex items-center gap-3">
+<button class="text-label-md font-label-md text-on-surface-variant hover:text-primary-container transition-colors" type="button">Edit</button>
+<button class="delete-btn text-label-md font-label-md text-error hover:text-tertiary transition-colors" type="button">Delete</button>
+</div>
+</div>
+</article>
+<!-- Note Card 4 -->
+<article class="note-card bg-surface-container-lowest dark:bg-on-surface/40 border border-outline-variant dark:border-outline rounded-xl p-5 card-shadow transition-all duration-200 flex flex-col justify-between gap-4" data-date="2025-05-01" data-pinned="false" data-title="Sprint Retro Ideas">
+<div>
+<div class="flex items-start justify-between gap-2">
+<span class="inline-block px-2.5 py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed-variant text-label-sm font-label-sm">Work</span>
+<button aria-label="Pin note" class="pin-btn text-on-surface-variant/60 hover:text-primary-container transition-colors" title="Pin" type="button">
+<span class="material-symbols-outlined text-[18px]">push_pin</span>
+</button>
+</div>
+<h3 class="mt-3 text-headline-sm font-headline-sm text-on-surface dark:text-inverse-on-surface">Sprint Retro Ideas</h3>
+<p class="mt-1.5 text-body-md font-body-md text-on-surface-variant dark:text-surface-variant line-clamp-2">
+              Celebrate faster PR turnaround times and propose dedicated focus blocks on Tuesday mornings.
+            </p>
+</div>
+<div class="flex items-center justify-between pt-3 border-t border-outline-variant/40 dark:border-outline/40">
+<span class="text-label-sm font-label-sm text-on-surface-variant dark:text-surface-variant">May 1, 2025</span>
+<div class="flex items-center gap-3">
+<button class="text-label-md font-label-md text-on-surface-variant hover:text-primary-container transition-colors" type="button">Edit</button>
+<button class="delete-btn text-label-md font-label-md text-error hover:text-tertiary transition-colors" type="button">Delete</button>
+</div>
+</div>
+</article>
+</div>
+</section>
+</main>
+<script>
+    // Dark Mode Toggle
+    const htmlEl = document.documentElement;
+    const themeToggleBtn = document.getElementById('themeToggleBtn');
+    const themeIcon = document.getElementById('themeIcon');
+
+    themeToggleBtn.addEventListener('click', () => {
+      htmlEl.classList.toggle('dark');
+      const isDark = htmlEl.classList.contains('dark');
+      themeIcon.textContent = isDark ? 'light_mode' : 'dark_mode';
+    });
+
+    // Live Character Counters
+    const noteTitleInput = document.getElementById('noteTitleInput');
+    const titleCounter = document.getElementById('titleCounter');
+    const noteBodyInput = document.getElementById('noteBodyInput');
+    const bodyCounter = document.getElementById('bodyCounter');
+
+    noteTitleInput.addEventListener('input', () => {
+      titleCounter.textContent = `${noteTitleInput.value.length} / 100`;
+    });
+
+    noteBodyInput.addEventListener('input', () => {
+      bodyCounter.textContent = `${noteBodyInput.value.length} chars`;
+    });
+
+    // Color Label Selector
+    const colorDots = document.querySelectorAll('.color-dot');
+    let selectedColor = 'default';
+
+    colorDots.forEach(dot => {
+      dot.addEventListener('click', () => {
+        colorDots.forEach(d => d.classList.remove('ring-2', 'ring-primary-container', 'ring-offset-2'));
+        dot.classList.add('ring-2', 'ring-primary-container', 'ring-offset-2');
+        selectedColor = dot.dataset.color;
+      });
+    });
+
+    // Search Filter
+    const searchInput = document.getElementById('searchInput');
+    searchInput.addEventListener('input', (e) => {
+      const query = e.target.value.toLowerCase();
+      document.querySelectorAll('.note-card').forEach(card => {
+        const text = card.textContent.toLowerCase();
+        card.style.display = text.includes(query) ? '' : 'none';
+      });
+    });
+
+    // Delete Note
+    document.addEventListener('click', (e) => {
+      const deleteBtn = e.target.closest('.delete-btn');
+      if (deleteBtn) {
+        const card = deleteBtn.closest('.note-card');
+        card.remove();
+      }
+    });
+
+    // Create Note
+    const createNoteForm = document.getElementById('createNoteForm');
+    const othersGrid = document.getElementById('othersGrid');
+
+    createNoteForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const title = noteTitleInput.value.trim();
+      const body = noteBodyInput.value.trim();
+      if (!title && !body) return;
+
+      const card = document.createElement('article');
+      card.className = 'note-card bg-surface-container-lowest dark:bg-on-surface/40 border border-outline-variant dark:border-outline rounded-xl p-5 card-shadow transition-all duration-200 flex flex-col justify-between gap-4';
+      card.dataset.pinned = 'false';
+      card.dataset.title = title || 'Untitled';
+
+      const today = new Date().toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
+      card.innerHTML = `
+        <div>
+          <div class="flex items-start justify-between gap-2">
+            <span class="inline-block px-2.5 py-0.5 rounded-full bg-surface-container text-on-surface-variant text-label-sm font-label-sm">Note</span>
+            <button type="button" class="pin-btn text-on-surface-variant/60 hover:text-primary-container transition-colors" aria-label="Pin note" title="Pin">
+              <span class="material-symbols-outlined text-[18px]">push_pin</span>
+            </button>
+          </div>
+          <h3 class="mt-3 text-headline-sm font-headline-sm text-on-surface dark:text-inverse-on-surface">${title || 'Untitled'}</h3>
+          <p class="mt-1.5 text-body-md font-body-md text-on-surface-variant dark:text-surface-variant line-clamp-2">${body}</p>
+        </div>
+        <div class="flex items-center justify-between pt-3 border-t border-outline-variant/40 dark:border-outline/40">
+          <span class="text-label-sm font-label-sm text-on-surface-variant dark:text-surface-variant">${today}</span>
+          <div class="flex items-center gap-3">
+            <button type="button" class="text-label-md font-label-md text-on-surface-variant hover:text-primary-container transition-colors">Edit</button>
+            <button type="button" class="delete-btn text-label-md font-label-md text-error hover:text-tertiary transition-colors">Delete</button>
+          </div>
+        </div>
+      `;
+
+      othersGrid.prepend(card);
+      noteTitleInput.value = '';
+      noteBodyInput.value = '';
+      titleCounter.textContent = '0 / 100';
+      bodyCounter.textContent = '0 chars';
+    });
+  </script>
+</body></html>
